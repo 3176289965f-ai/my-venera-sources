@@ -11,9 +11,4 @@ Xiang 的 Venera 合并漫画源列表。
 - 名称：任意，如“我的漫画源”
 - URL：https://cdn.jsdelivr.net/gh/3176289965f-ai/my-venera-sources@main/index.json
 
-使用方法（Hentai-Park 来源库）：
-- 名称：Xiang 的成人漫画源（Hentai-Park）
-- URL：https://cdn.jsdelivr.net/gh/3176289965f-ai/my-venera-sources@main/hentai-park-index.json
-- 文件：`hentai-park-index.json`（仓库索引）+ 12 个 `*-park.js` 插件（无遮韩漫、MANHUA18、漫蛙、鸟鸟韩漫、酸奶漫画、H-Comic、jcomic、热辣漫画、漫小肆、hitomi.la、漫蛙吧、18漫画；Hentai-Park 的 `Park.register` 格式，和 Venera 的 `.js` 不是同一个文件，不能混用）。
-- 在 Hentai-Park 里：我的 → 站点 → 添加站点，输入上面这个 URL 安装。
-- 注意：两个库的索引文件不同，Venera 用 `index.json`，Hentai-Park 用 `hentai-park-index.json`，不要贴错地址。
+Hentai-Park 来源库已搬到 3176289965f-ai/Hentai-Park-myself（custom-sources/），安装地址：https://cdn.jsdelivr.net/gh/3176289965f-ai/Hentai-Park-myself@main/custom-sources/hentai-park-index.json
