@@ -222,12 +222,6 @@
     "version": "1.0.0"
   },
   {
-    "name": "好看漫画",
-    "url": "https://cdn.jsdelivr.net/gh/3176289965f-ai/my-venera-sources@main/haokan.js",
-    "key": "haokan",
-    "version": "1.0.0"
-  },
-  {
     "name": "奈奈",
     "url": "https://cdn.jsdelivr.net/gh/3176289965f-ai/my-venera-sources@main/nainai.js",
     "key": "nainai",
