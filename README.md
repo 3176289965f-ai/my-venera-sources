@@ -10,5 +10,3 @@ Xiang 的 Venera 合并漫画源列表。
 使用方法（Venera 来源库）：
 - 名称：任意，如“我的漫画源”
 - URL：https://cdn.jsdelivr.net/gh/3176289965f-ai/my-venera-sources@main/index.json
-
-Hentai-Park 来源库已搬到 3176289965f-ai/Hentai-Park-myself（custom-sources/），安装地址：https://cdn.jsdelivr.net/gh/3176289965f-ai/Hentai-Park-myself@main/custom-sources/hentai-park-index.json
