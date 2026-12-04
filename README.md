@@ -10,3 +10,10 @@ Xiang 的 Venera 合并漫画源列表。
 使用方法（Venera 来源库）：
 - 名称：任意，如“我的漫画源”
 - URL：https://cdn.jsdelivr.net/gh/3176289965f-ai/my-venera-sources@main/index.json
+
+使用方法（Hentai-Park 来源库）：
+- 名称：无遮韩漫（Hentai-Park）
+- URL：https://cdn.jsdelivr.net/gh/3176289965f-ai/my-venera-sources@main/hentai-park-index.json
+- 文件：`hentai-park-index.json`（仓库索引）+ `wuzhe-park.js`（无遮韩漫插件，Hentai-Park 的 `Park.register` 格式，和 Venera 的 `wuzhe.js` 不是同一个文件，不能混用）。
+- 在 Hentai-Park 里：我的 → 站点 → 添加站点，输入上面这个 URL 安装。
+- 注意：两个库的索引文件不同，Venera 用 `index.json`，Hentai-Park 用 `hentai-park-index.json`，不要贴错地址。
